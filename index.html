@@ -96,7 +96,22 @@
         </p>
         <a href="https://github.com/Logitghost/nn-zero-to-hero/tree/main/makemore" target="_blank">View code →</a>
       </div>
-
+      <div class="project-card">
+        <div class="project-card-header">
+          <div>
+            <h2>RAG Document Retrieval Pipeline (PDF Q&A)</h2>
+            <h5>using Langchain, sentance tranformer</h5>
+          </div>
+          <span class="project-tag">PyTorch</span>
+        </div>
+        <p>
+          Built a PDF ingestion pipeline (LangChain + PyMuPDF) over 5 course PDFs (73 pages); split with
+          RecursiveCharacterTextSplitter (1000 chars, 200 overlap) into 204 chunks. Generated 384-dim all-MiniLM-L6-v2 embeddings and indexed them in a persistent ChromaDB collection with
+          source metadata. Designed modular EmbeddingManager, VectorDatabaseManager and RAGRetriever classes for top-k semantic
+          search with score thresholding
+        </p>
+        <a href="https://github.com/Logitghost/nn-zero-to-hero/tree/main/makemore" target="_blank">View code →</a>
+      </div>
       <div class="project-card">
         <div class="project-card-header">
           <div>
